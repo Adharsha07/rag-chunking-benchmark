@@ -1,0 +1,52 @@
+{"id": "q01", "doc": "billing", "question": "How much does the Team plan cost for each seat?", "evidence": "The Team plan costs $40 per seat per month"}
+{"id": "q02", "doc": "billing", "question": "What is the price for storage beyond what the plan includes?", "evidence": "charged at $0.023 per GB per month"}
+{"id": "q03", "doc": "billing", "question": "How many times is a failed card charge retried?", "evidence": "Harbor retries the charge three times over seven days"}
+{"id": "q04", "doc": "billing", "question": "What happens to a workspace after the last payment retry fails?", "evidence": "the workspace is placed in read-only mode"}
+{"id": "q05", "doc": "billing", "question": "Within how many days must a refund for a duplicate charge be requested?", "evidence": "requested within 60 days of the invoice date"}
+{"id": "q06", "doc": "billing", "question": "When are monthly invoices generated?", "evidence": "Invoices are generated on the first business day of each month"}
+{"id": "q07", "doc": "data_retention", "question": "How long is raw event data kept by default?", "evidence": "Raw event data is kept for 13 months by default"}
+{"id": "q08", "doc": "data_retention", "question": "How long can a deleted dataset be restored from the recycle bin?", "evidence": "it moves to a recycle bin for 14 days"}
+{"id": "q09", "doc": "data_retention", "question": "How quickly do user erasure jobs finish?", "evidence": "Erasure jobs finish within 72 hours"}
+{"id": "q10", "doc": "data_retention", "question": "How often are production databases backed up?", "evidence": "Production databases are backed up every 6 hours"}
+{"id": "q11", "doc": "data_retention", "question": "What is the maximum extended retention for regulated industries?", "evidence": "extended up to 7 years for regulated industries"}
+{"id": "q12", "doc": "data_retention", "question": "Who can place or lift a legal hold?", "evidence": "Only the Harbor legal team can place or lift a hold"}
+{"id": "q13", "doc": "api_limits", "question": "How many requests per minute can one API key send?", "evidence": "Each API key may send 600 requests per minute"}
+{"id": "q14", "doc": "api_limits", "question": "What status code is returned when the rate limit is exceeded?", "evidence": "Requests over the limit receive HTTP status 429"}
+{"id": "q15", "doc": "api_limits", "question": "How long do pagination cursors stay valid?", "evidence": "Cursors expire after 24 hours"}
+{"id": "q16", "doc": "api_limits", "question": "When are unused API keys disabled?", "evidence": "keys that have not been used for 180 days are disabled automatically"}
+{"id": "q17", "doc": "api_limits", "question": "Which header carries the webhook signature?", "evidence": "HMAC-SHA256 signature in the X-Harbor-Signature header"}
+{"id": "q18", "doc": "api_limits", "question": "When will API version v1 stop accepting requests?", "evidence": "Version v1 will stop accepting requests on 30 June 2027"}
+{"id": "q19", "doc": "api_limits", "question": "How many queries can run concurrently in a workspace?", "evidence": "20 concurrent running queries per workspace"}
+{"id": "q20", "doc": "incident_response", "question": "Which incident severities page on-call outside business hours?", "evidence": "Only SEV1 and SEV2 incidents page the on-call engineer outside business hours"}
+{"id": "q21", "doc": "incident_response", "question": "How long before an unacknowledged page escalates to the secondary?", "evidence": "If the primary does not acknowledge within 5 minutes"}
+{"id": "q22", "doc": "incident_response", "question": "How often must the status page be updated during an incident?", "evidence": "posts customer updates on the status page at least every 30 minutes"}
+{"id": "q23", "doc": "incident_response", "question": "When is the postmortem due?", "evidence": "A written postmortem is due within 5 business days"}
+{"id": "q24", "doc": "incident_response", "question": "When does the on-call rotation change?", "evidence": "The rotation changes every Monday at 10:00 local time"}
+{"id": "q25", "doc": "incident_response", "question": "What is the default first action when an incident starts soon after a release?", "evidence": "Rolling back the most recent deploy is the default first action"}
+{"id": "q26", "doc": "security_access", "question": "What is the minimum password length?", "evidence": "Passwords must be at least 12 characters long"}
+{"id": "q27", "doc": "security_access", "question": "After how much inactivity do web sessions expire?", "evidence": "Web sessions expire after 12 hours of inactivity"}
+{"id": "q28", "doc": "security_access", "question": "How many IP ranges can be added to the allowlist?", "evidence": "Up to 50 ranges can be added to one workspace"}
+{"id": "q29", "doc": "security_access", "question": "Which account can still use a password when single sign-on is enforced?", "evidence": "except one break-glass admin account"}
+{"id": "q30", "doc": "security_access", "question": "How long is the audit log kept?", "evidence": "The audit log is kept for one year"}
+{"id": "q31", "doc": "warehouse_sync", "question": "Which destinations can warehouse sync write to?", "evidence": "Supported destinations are Snowflake, BigQuery, Redshift and Postgres"}
+{"id": "q32", "doc": "warehouse_sync", "question": "What happens if a sync is still running when its next run is due?", "evidence": "is skipped rather than queued"}
+{"id": "q33", "doc": "warehouse_sync", "question": "What column is added when soft delete mode is on?", "evidence": "adds a boolean column named _harbor_deleted"}
+{"id": "q34", "doc": "warehouse_sync", "question": "What auto-suspend setting is recommended for the Snowflake warehouse?", "evidence": "auto-suspend set to 60 seconds"}
+{"id": "q35", "doc": "warehouse_sync", "question": "What happens after a sync fails three times in a row?", "evidence": "If a sync fails three times in a row it is paused"}
+{"id": "q36", "doc": "release_process", "question": "What share of traffic does a canary deploy serve?", "evidence": "a canary that serves 5 percent of traffic"}
+{"id": "q37", "doc": "release_process", "question": "How long must a change stay on staging before production?", "evidence": "on staging for at least 30 minutes with no failing checks"}
+{"id": "q38", "doc": "release_process", "question": "How far in advance must breaking API changes be announced?", "evidence": "announced at least 90 days in advance"}
+{"id": "q39", "doc": "release_process", "question": "When is a canary rolled back automatically?", "evidence": "If the canary error rate is more than double the baseline"}
+{"id": "q40", "doc": "onboarding", "question": "When do teammate invitations expire?", "evidence": "Invitations expire after 7 days"}
+{"id": "q41", "doc": "onboarding", "question": "Can the workspace region be changed after creation?", "evidence": "the region cannot be changed later"}
+{"id": "q42", "doc": "onboarding", "question": "What is the support response target for urgent Enterprise issues?", "evidence": "a response target of 4 hours for urgent issues"}
+{"id": "q43", "doc": "billing", "question": "What does read-only mode pause, and how is it lifted?", "evidence": ["scheduled syncs and new queries are paused", "Paying the outstanding balance lifts read-only mode within ten minutes"]}
+{"id": "q44", "doc": "data_retention", "question": "How long are backups kept, and can they restore a single deleted table?", "evidence": ["they are kept for 35 days", "cannot be used to restore an individual table"]}
+{"id": "q45", "doc": "api_limits", "question": "What should a client do after receiving a 429 response?", "evidence": ["The header gives the number of seconds to wait before retrying", "Clients should back off exponentially and add random jitter"]}
+{"id": "q46", "doc": "incident_response", "question": "Which roles does a SEV1 need, and what does the commander do?", "evidence": ["an incident commander, a communications lead and a scribe", "The incident commander makes decisions and does not debug"]}
+{"id": "q47", "doc": "security_access", "question": "What can editors do, and which role manages billing?", "evidence": ["Editors can create datasets, models and syncs", "Admins can manage users, billing and security settings"]}
+{"id": "q48", "doc": "warehouse_sync", "question": "How are new and dropped source columns handled in the destination?", "evidence": ["added to the destination automatically as a nullable column", "Dropped columns are kept in the destination and filled with nulls"]}
+{"id": "q49", "doc": "release_process", "question": "When is the deploy freeze, and what may ship during it?", "evidence": ["There is a deploy freeze from the last Friday before a major holiday until the following Tuesday", "only fixes for SEV1 or SEV2 incidents may be deployed"]}
+{"id": "q50", "doc": "onboarding", "question": "How long can a large source's first load take, and where is progress shown?", "evidence": ["may take several hours to finish", "Progress is shown on the Sources page"]}
+{"id": "q51", "doc": "warehouse_sync", "question": "What does soft delete mode add, and what does hard delete mode require?", "evidence": ["adds a boolean column named _harbor_deleted", "requires a primary key on the table"]}
+{"id": "q52", "doc": "api_limits", "question": "How many times are failed webhook deliveries retried?", "evidence": "Failed deliveries are retried up to 8 times over roughly 12 hours"}
